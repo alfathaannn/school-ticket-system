@@ -91,8 +91,8 @@ Anda dapat mendaftarkan akun secara bebas di Supabase Auth Dashboard. Untuk kepe
 
 | Role | Email | Password | User Metadata (WAJIB diisi saat buat user) |
 |------|-------|----------|--------------------------------------------|
-| **Teacher** | `teacher@test.com` | `teacher123` | `{"role": "teacher", "full_name": "Guru Budi"}` |
-| **Admin** | `admin@test.com` | `admin123` | `{"role": "admin", "full_name": "Admin Sari"}` |
+| **Teacher** | `teacher@test.com` | `teacher123` | `{"role": "teacher", "full_name": "User Teacher"}` |
+| **Admin** | `admin@test.com` | `admin123` | `{"role": "admin", "full_name": "User Admin"}` |
 
 ---
 
@@ -139,4 +139,4 @@ school-ticket-system/
 
 ---
 
-*Selamat menguji! Jika Anda memiliki pertanyaan atau kendala seputar instalasi, silakan hubungi tim pengembang.* 😊
+*Jika Anda memiliki pertanyaan atau kendala seputar instalasi, silakan hubungi saya [EMAIL_ADDRESS].*
