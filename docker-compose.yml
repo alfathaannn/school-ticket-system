@@ -1,0 +1,27 @@
+# ============================================
+# docker-compose.yml — "Orkestrator" kontainer
+#
+# Kalau Dockerfile = resep untuk 1 makanan,
+# docker-compose = menu restoran yang mengatur semua makanan sekaligus.
+#
+# Saat ini kita cuma punya 1 service (web app Next.js),
+# tapi docker-compose tetap berguna karena:
+# 1. Reviewer cukup ketik `docker compose up` (simpel!)
+# 2. Kalau nanti tambah service (Redis, etc), tinggal tambah di sini
+# 3. Environment variables bisa dikelola dengan rapi
+# ============================================
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      # port_di_komputer_kamu:port_di_dalam_container
+      # Artinya: buka localhost:3000 di browser → masuk ke container port 3000
+      - "3000:3000"
+    env_file:
+      # Baca environment variables dari file .env.local
+      # Reviewer perlu buat file ini dari .env.example
+      - .env.local
+    restart: unless-stopped

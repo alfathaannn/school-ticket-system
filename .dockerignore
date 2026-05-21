@@ -1,0 +1,16 @@
+# ============================================
+# .dockerignore — File yang TIDAK perlu di-copy ke dalam Docker
+#
+# Sama konsepnya dengan .gitignore, tapi untuk Docker.
+# Tanpa file ini, Docker akan copy node_modules (ratusan MB!),
+# .git history, dll yang tidak dibutuhkan → build jadi lambat.
+# ============================================
+
+node_modules
+.next
+.git
+.gitignore
+*.md
+docker-compose.yml
+.env*
+!.env.example
