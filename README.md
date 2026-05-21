@@ -139,4 +139,4 @@ school-ticket-system/
 
 ---
 
-*Jika Anda memiliki pertanyaan atau kendala seputar instalasi, silakan hubungi saya [EMAIL](muhammadalfathan0433@gmail.com).*
+*Jika Anda memiliki pertanyaan atau kendala seputar instalasi, silakan hubungi saya [Email](mailto:muhammadalfathan0433@gmail.com).*
