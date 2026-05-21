@@ -1,24 +1,19 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
 /**
- * Font Setup — Geist dari Vercel
+ * Font Setup — Plus Jakarta Sans
  * 
  * Kenapa pakai next/font/google?
  * → Font di-download saat build, BUKAN dari CDN saat user buka halaman
  * → Lebih cepat loading, tidak ada "flash of unstyled text"
  * → Google Fonts tanpa mengirim data ke Google (privacy-friendly)
  * 
- * `variable` artinya font disimpan sebagai CSS variable (--font-geist-sans)
+ * `variable` artinya font disimpan sebagai CSS variable (--font-plus-jakarta-sans)
  * sehingga bisa kita pakai di CSS manapun.
  */
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const plusJakartaSans = Plus_Jakarta_Sans({
+  variable: "--font-plus-jakarta-sans",
   subsets: ["latin"],
 });
 
@@ -54,7 +49,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${plusJakartaSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
